@@ -6,7 +6,6 @@
 <p align="center"><strong>Outfit berikutnya sudah ada di lemarimu.</strong></p>
 <p align="center">
   <img alt="Status" src="https://img.shields.io/badge/status-planned%20wave%203-831843">
-  <img alt="Founder" src="https://img.shields.io/badge/founder-Abdulloh%20Hafidz-111827">
 </p>
 
 ## Status
@@ -76,10 +75,7 @@ Prinsip: rahasia hanya lewat environment variables (lihat `.env.example`, tanpa 
 | Tipografi | Headline: serif display lembut untuk kesan fashion, body Inter. Wordmark tetap sans agar terbaca kecil. |
 | Voice/tone | Ringan, personal, Bahasa Indonesia sehari-hari. Fokus memakai yang sudah dimiliki, bukan mendorong belanja baru. |
 
-## Founder
-
-Dibangun oleh **Abdulloh Hafidz** (Hafidz Dev) — full-stack developer & SEO dari Indonesia.
-Portfolio: [abdullohhafidz.web.id](https://abdullohhafidz.web.id)
+## Prinsip
 
 Produk ini bagian dari portofolio 10 produk yang dibangun bertahap dengan prinsip:
 produk benar-benar dipakai user nyata dulu, baru fitur dan credit menyusul.
