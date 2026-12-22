@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="200" viewBox="0 0 720 200" role="img" aria-label="LemariKu logo">
+  <rect width="720" height="200" rx="28" fill="#831843"/>
+  <g transform="translate(18 20)"><circle cx="80" cy="42" r="10" fill="none" stroke="#FFFFFF" stroke-width="8"/><path d="M80 52 L28 104 a8 8 0 0 0 6 14 h92 a8 8 0 0 0 6 -14 Z" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round"/><circle cx="80" cy="92" r="9" fill="#FB7185"/></g>
+  <text x="196" y="96" font-family="Inter, 'Plus Jakarta Sans', Arial, sans-serif" font-size="44" font-weight="800" fill="#FFFFFF">LemariKu</text>
+  <text x="198" y="136" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="500" fill="#FB7185">Outfit berikutnya sudah ada di lemarimu.</text>
+</svg>
